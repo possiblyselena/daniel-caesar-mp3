@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <meta
+      http-equiv="X-Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <link rel="stylesheet" href="style.css">
+    <title>Selena secret songs</title>
+  </head>
+  <body>
+    <h3>Uncovered MP3</h3>
+    <div class ="player">
+        <img id="image" src="default">
+        <h2>Daniel Caesar - Unreleased</h2>
+        <h1 id="songname">Song Name</h1>
+        <audio id="audio"></audio>
+
+        <div class="playbar">
+          <div id="progress-bar"></div>
+          <div id="progress-thumb"></div>
+        </div>
+
+        <div class="toolbar">
+            <button id="reverse"><img src="images/reverse.svg" width="50px"></button>
+            <button id="play">
+              <img id="playicon"src="images/forward.svg" width="20px">
+            </button>
+            <button id="forward"><img src="images/forward.svg" width="50px"></button>
+        </div>
+    </div>
+  <script src="script.js"></script>
+  </body>
+</html>
